@@ -2,7 +2,13 @@
 
 A modern, beautifully designed productivity application built with Python and Flask. OrganizeIt lets you create, manage, and track tasks across multiple custom lists with a seamless dark/light mode experience.
 
-![OrganizeIt Preview](api/static/assets/img/preview.webp)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/preview-light.webp" />
+  <img alt="OrganizeIt preview" src="docs/preview-dark.webp" />
+</picture>
+
+**Live demo:** [todo.the-whiz.dev](https://todo.the-whiz.dev)
 
 ## Features
 
